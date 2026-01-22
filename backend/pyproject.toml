@@ -1,0 +1,12 @@
+[project]
+name = "pup-rrdms-backend"
+version = "0.1.0"
+description = "PUP Registrar Records and Document Management System backend"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.black]
+line-length = 100
+
+[tool.isort]
+profile = "black"
